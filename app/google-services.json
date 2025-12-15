@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "817263975362",
+    "project_id": "mentalwellnesstracker-4fc18",
+    "storage_bucket": "mentalwellnesstracker-4fc18.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:817263975362:android:a05071a1eb9b9e2025545b",
+        "android_client_info": {
+          "package_name": "eu.tutorials.mentalwellnesstracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD1apQjkaClGHsngCI-u7bXSz6cVUMn5hs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
